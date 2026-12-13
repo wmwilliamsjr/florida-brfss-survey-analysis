@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# BRFSS data and documents (download from CDC, don't commit)
+data/
+*.XPT
+*.xpt
+# Study workbook and Excel temp files
+*.xlsx
+~$*
